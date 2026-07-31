@@ -1,0 +1,8 @@
+{
+  "name": "nura shop",
+  "description": "Comprehensive store inventory manager, retail shop catalog, POS checkout, and business analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
